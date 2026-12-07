@@ -1,0 +1,10 @@
+import { ProcessStep } from '../motor/process-step.model';
+
+export const PROCESS_4505: ProcessStep[] = [
+  { id: 'unidad-solicitante', title: 'Unidad Solicitante', shortTitle: 'Solicitud', description: 'Prepara la nota de inicio, el formulario de requerimiento y las especificaciones; incorpora el reporte SICOES y el respaldo del precio del Catálogo Electrónico.', documents: ['Nota de Solicitud de Inicio · D.S. 4505', 'Formulario de Requerimiento · Unidad Solicitante y verificación de Almacenes/Activos si aplica', 'Especificaciones Técnicas', 'Reporte de Solicitud de Contratación · SICOES', 'Respaldo de precio referencial · LINAME o Catálogo Electrónico'] },
+  { id: 'jefe-medico', title: 'Jefatura Médica', shortTitle: 'Jefatura', description: 'Revisa la necesidad y aprueba o devuelve con observaciones.', documents: ['Visto bueno / observaciones'] },
+  { id: 'adm-financiero', title: 'Resumen del proceso · Administración Financiera', shortTitle: 'Resumen y aprobación', description: 'Consolida los datos del proceso y registra aprobación financiera.', documents: ['Resumen del proceso', 'Aprobación financiera'] },
+  { id: 'presupuesto', title: 'Presupuesto', shortTitle: 'Presupuesto', description: 'Completa la certificación en el formulario de requerimiento y adjunta el certificado presupuestario firmado.', documents: ['Formulario de Requerimiento · certificación presupuestaria', 'Certificado Presupuestario firmado'] },
+  { id: 'planificacion', title: 'Planificación', shortTitle: 'Planificación', description: 'Valida el PAC 01 cuando el monto supera Bs. 20.000,00 y registra la revisión del POA.', documents: ['Formulario PAC 01 · si supera Bs. 20.000,00', 'Constancia de validación de Planificación / POA'] },
+  { id: 'contrataciones', title: 'Contrataciones', shortTitle: 'Contrataciones', description: 'Recibe y revisa la carpeta, verifica los requisitos y gestiona la modalidad hasta la contratación.', documents: ['Solicitud y respaldo del proceso', 'Evaluación / adjudicación según modalidad', 'Documentación de contratación'] },
+];

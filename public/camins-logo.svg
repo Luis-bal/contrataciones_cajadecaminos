@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 270" role="img" aria-labelledby="title">
+  <title id="title">Emblema de Caja de Salud de Caminos</title>
+  <g>
+    <circle cx="45" cy="30" r="24" fill="#ffe500"/>
+    <path d="m45 30 21 13a24 24 0 0 1-21 11z" fill="#d8be00"/>
+    <path d="M96 2c8 0 13 4 13 12v94H7c-7 0-10-5-5-11l62-31z" fill="#ffe500"/>
+    <path d="m63 66 46 42H7c-7 0-10-5-5-11z" fill="#e8c900"/>
+  </g>
+  <g>
+    <circle cx="225" cy="30" r="24" fill="#e50012"/>
+    <path d="m225 30-21 13a24 24 0 0 0 21 11z" fill="#c9000e"/>
+    <path d="M161 2c-8 0-13 4-13 12v94h102c7 0 10-5 5-11l-62-31z" fill="#ef0010"/>
+    <path d="m193 66-45 42h102c7 0 10-5 5-11z" fill="#c9161d"/>
+  </g>
+  <g>
+    <circle cx="30" cy="220" r="24" fill="#00a344"/>
+    <path d="m30 220 21 13a24 24 0 0 1-21 11z" fill="#00853b"/>
+    <path d="M8 155h101v103c0 8-5 11-11 5l-34-60-60-32c-7-4-5-16 4-16z" fill="#00a344"/>
+    <path d="m64 203 45-48v103c0 8-5 11-11 5z" fill="#078b3d"/>
+  </g>
+  <g>
+    <circle cx="240" cy="220" r="24" fill="#ff982f"/>
+    <path d="m240 220-21 13a24 24 0 0 0 21 11z" fill="#d77b2d"/>
+    <path d="M262 155H161v103c0 8 5 11 11 5l34-60 60-32c7-4 5-16-4-16z" fill="#ff982f"/>
+    <path d="m206 203-45-48v103c0 8 5 11 11 5z" fill="#d57c35"/>
+  </g>
+</svg>

@@ -44,7 +44,11 @@ app.use((req, res, next) => {
     .then((response) =>
       response ? writeResponseToNodeResponse(response, res) : next(),
     )
-    .catch(next);
+    .catch((error: unknown) => {
+      // La navegación del navegador puede cancelar una petición SSR; es normal.
+      if (error instanceof Error && error.name === 'AbortError') return;
+      next(error);
+    });
 });
 
 /**

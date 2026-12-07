@@ -1,0 +1,9 @@
+<main class="login-shell">
+  <section class="login-art">
+    <div class="brand"><img class="brand-logo" src="/camins-logo.svg" alt=""><span>Caja de Salud de Caminos y R.A.<small>Contrataciones</small></span></div>
+    <div class="art-copy"><span class="eyebrow">GESTIÓN INSTITUCIONAL</span><h1>El proceso,<br>claro en cada paso.</h1><p>Solicitudes, documentos y aprobaciones en un expediente digital con seguimiento de cada área.</p></div>
+    <div class="art-footer"><span>D.S. 4505 · Compra Nacional Directa</span><span>D.S. 0181 · Contratación Menor</span></div>
+  </section>
+  <section class="login-panel"><div class="login-form"><span class="eyebrow">ACCESO AL SISTEMA</span><h2>Bienvenido</h2><p class="muted">Ingresa con la cuenta registrada en el servidor.</p><label>Usuario<input [(ngModel)]="username" autocomplete="username" placeholder="Tu usuario"></label><label>Contraseña<input [(ngModel)]="password" type="password" autocomplete="current-password" placeholder="Tu contraseña" (keyup.enter)="submit()"></label>@if(error()){<p class="muted" role="alert">{{error()}}</p>}<button class="primary full" (click)="submit()" [disabled]="loading()">Entrar al sistema <span>→</span></button><p class="login-note">Acceso protegido y expedientes compartidos en la base institucional</p></div></section>
+  <div class="login-seal">CC</div>
+</main>
